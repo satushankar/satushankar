@@ -17,42 +17,27 @@
 
 <table>
   <tr>
-    <td width="25%" valign="top">
-      <a href="https://play.google.com/store/apps/details?id=com.krish.expensio"><strong>Expensio</strong></a> <code>Google Play</code>
+    <td width="50%" valign="top">
+      <a href="https://github.com/satushankar/expensio-app"><strong>Expensio</strong></a> <code>Google Play</code>
       <br /><br />
-      Offline-first expense tracker, shipped solo to the Play Store. No ads, no tracking.
+      Offline-first expense tracker, shipped solo to the Play Store. Multiple accounts, monthly budgets, CSV/PDF/XLSX export, biometric lock. No ads, no tracking, no data collected.
       <br /><br />
-      <sub><code>React Native 0.81</code> <code>TypeScript</code></sub>
+      <sub><code>React Native 0.81</code> <code>Expo</code> <code>TypeScript</code></sub>
     </td>
-    <td width="25%" valign="top">
+    <td width="50%" valign="top">
       <a href="https://github.com/satushankar/linknest"><strong>LinkNest</strong></a> <code>Live</code>
       <br /><br />
-      Local-first bookmark manager with on-device semantic search. 20 ADRs.
+      Local-first visual bookmark manager. On-device semantic search, Reader Mode, ⌘K palette, browser extension, PWA. 20 architecture decision records.
       <br /><br />
-      <sub><code>Next.js 16</code> <code>React 19</code></sub>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://github.com/satushankar/academic-research-platform"><strong>Research Platform</strong></a> <code>Live</code>
-      <br /><br />
-      WCAG 2.2 AA publications platform for an IIT Patna faculty member. Zero layout shift.
-      <br /><br />
-      <sub><code>RSC</code> <code>React 19</code></sub>
-    </td>
-    <td width="25%" valign="top">
-      <a href="https://github.com/satushankar/student-affairs-office-iitp"><strong>Student Affairs</strong></a> <code>Live</code>
-      <br /><br />
-      Data-driven institutional site with a hardened contact form.
-      <br /><br />
-      <sub><code>App Router</code> <code>TypeScript</code></sub>
+      <sub><code>Next.js 16</code> <code>React 19</code> <code>Dexie</code></sub>
     </td>
   </tr>
   <tr>
-    <td colspan="4">
+    <td colspan="2">
       <sub>
         <strong>Also:</strong>
         <a href="https://github.com/satushankar/saakshya">Saakshya</a> (SIH26231 verifiable field drug-test companion) &bull;
-        <a href="https://github.com/satushankar/expensio-app">Expensio docs</a> &bull;
-        <strong>1st place, NJACK Open Source Sprint</strong> — 26 merged PRs in 3 days, fixing race conditions in someone else's codebase
+        <strong>1st place, NJACK Open Source Sprint</strong>
       </sub>
     </td>
   </tr>
@@ -63,7 +48,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-signal-dark.svg">
-    <img src="./assets/profile-signal-light.svg" alt="26 merged pull requests, 1 app on Google Play, 3 live web apps" width="100%" />
+    <img src="./assets/profile-signal-light.svg" alt="1 app on Google Play, 3 live web apps, 20 architecture decision records" width="100%" />
   </picture>
 </div>
 
