@@ -41,14 +41,14 @@ text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Ub
 <rect x="76.0" y="175" width="8.7" height="7" rx="3.5" fill="#58a6ff"><animate attributeName="width" values="0;0;8.7" keyTimes="0;0.00;1" dur="1.40s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>
 <rect x="240.0" y="92" width="172" height="104" rx="14" fill="#090c11" fill-opacity=".8" stroke="#3a6db0" stroke-opacity=".85"/>
 <text x="264.0" y="122" font-size="13" font-weight="700" letter-spacing="1" fill="#9aa4b2">Contributions</text>
-<text x="262.0" y="162" font-size="36" font-weight="800" fill="#22d3ee">117</text>
+<text x="262.0" y="162" font-size="36" font-weight="800" fill="#22d3ee">118</text>
 <rect x="264.0" y="175" width="124" height="7" rx="3.5" fill="#1f242c"/>
 <rect x="264.0" y="175" width="124.0" height="7" rx="3.5" fill="#22d3ee"><animate attributeName="width" values="0;0;124.0" keyTimes="0;0.08;1" dur="1.55s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>
 <rect x="428.0" y="92" width="172" height="104" rx="14" fill="#090c11" fill-opacity=".8" stroke="#3a6db0" stroke-opacity=".85"/>
 <text x="452.0" y="122" font-size="13" font-weight="700" letter-spacing="1" fill="#9aa4b2">Repos</text>
 <text x="450.0" y="162" font-size="36" font-weight="800" fill="#a371f7">10</text>
 <rect x="452.0" y="175" width="124" height="7" rx="3.5" fill="#1f242c"/>
-<rect x="452.0" y="175" width="62.3" height="7" rx="3.5" fill="#a371f7"><animate attributeName="width" values="0;0;62.3" keyTimes="0;0.16;1" dur="1.70s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>
+<rect x="452.0" y="175" width="62.2" height="7" rx="3.5" fill="#a371f7"><animate attributeName="width" values="0;0;62.2" keyTimes="0;0.16;1" dur="1.70s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>
 <rect x="616.0" y="92" width="172" height="104" rx="14" fill="#090c11" fill-opacity=".8" stroke="#3a6db0" stroke-opacity=".85"/>
 <text x="640.0" y="122" font-size="13" font-weight="700" letter-spacing="1" fill="#9aa4b2">Followers</text>
 <text x="638.0" y="162" font-size="36" font-weight="800" fill="#3fb950">0</text>
