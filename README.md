@@ -32,7 +32,7 @@
       <sub><code>Next.js 16</code> <code>React 19</code></sub>
     </td>
     <td width="25%" valign="top">
-      <a href="https://github.com/satushankar/rahul-mishra-iitp-v2"><strong>Research Platform</strong></a> <code>Live</code>
+      <a href="https://github.com/satushankar/academic-research-platform"><strong>Research Platform</strong></a> <code>Live</code>
       <br /><br />
       WCAG 2.2 AA publications platform for an IIT Patna faculty member. Zero layout shift.
       <br /><br />
