@@ -34,11 +34,27 @@ OUT = os.path.dirname(os.path.abspath(__file__))
 
 # Edit these to override what GitHub returns. Leave as None / [] for live data.
 CONFIG = {
-    "name": None,          # display name, e.g. "Krish Singh"
-    "tagline": None,       # line under the name; defaults to bio, then top language
-    "projects": [],        # repo names (or "owner/name") to show; [] = pinned repos
+    "name": "Krish Singh",
+    "tagline": "Product Engineer, IIT Patna. I ship products, not prototypes.",
+    "projects": ["expensio-app", "linknest", "tripsplit", "academic-research-platform"],
     "max_projects": 4,
-    "languages": [],       # pills under the name; [] = top 4 by code size
+    "languages": ["TypeScript", "React Native", "Next.js", "Python"],
+    # Replaces the star count + language ring on a project card. Showcase repos have
+    # no code languages, so without this they render "0 stars" and an "n/a" ring.
+    "badges": {
+        "expensio-app": "Google Play",
+        "linknest": "Live",
+        "tripsplit": "Live",
+        "academic-research-platform": "Paid client",
+    },
+    # Proof tiles, in place of stars/followers counts (which read as zeros early on).
+    # (value, label, sub-label, colour). Every claim must be clickable from the README.
+    "proof": [
+        ("1", "App on Google Play", "com.krish.expensio", "#3fb950"),
+        ("3", "Live web apps", "in production", "#58a6ff"),
+        ("20", "ADRs written", "LinkNest decisions", "#a371f7"),
+        ("1st", "NJACK OSS Sprint", "open source", "#22d3ee"),
+    ],
     "grid_weeks": 34,      # how many recent weeks the playable grid shows
 }
 
@@ -281,6 +297,22 @@ def pick_projects(u):
     return picked[: CONFIG["max_projects"]]
 
 
+def status(x, y, cw, r, langs, accent):
+    badge = CONFIG["badges"].get(r["name"])
+    if not badge:
+        return (f'<text class="mono" x="{x + 22}" y="{y + 168}" font-size="12" fill="{accent}">★</text>'
+                f'<text class="mono" x="{x + 40}" y="{y + 168}" font-size="12" fill="#9aa4b2">{r["stargazerCount"]}   {esc(ago(r.get("pushedAt")))}</text>'
+                + donut(x + cw - 62, y + 112, langs, r["languages"]["totalSize"]))
+    cx, cy = x + cw - 62, y + 112
+    return (f'<circle class="pulse" cx="{x + 26}" cy="{y + 164}" r="4" fill="#3fb950"/>'
+            f'<text class="mono" x="{x + 38}" y="{y + 168}" font-size="12" font-weight="700" fill="#3fb950">{esc(badge.upper())}</text>'
+            f'<text class="mono" x="{x + cw - 22}" y="{y + 168}" text-anchor="end" font-size="11" fill="#6e7681">{esc(ago(r.get("pushedAt")))}</text>'
+            f'<circle cx="{cx}" cy="{cy}" r="30" fill="none" stroke="#1c2129" stroke-width="8"/>'
+            f'<circle cx="{cx}" cy="{cy}" r="30" fill="none" stroke="#3fb950" stroke-width="8" stroke-opacity=".85"/>'
+            f'<circle class="pulse" cx="{cx}" cy="{cy}" r="36" fill="none" stroke="#3fb950" stroke-opacity=".35"/>'
+            f'<text x="{cx}" y="{cy + 4.5}" text-anchor="middle" font-size="11.5" font-weight="800" fill="#f0f3f8">LIVE</text>')
+
+
 def projects(u):
     repos = pick_projects(u)
     cols, gap, top = 2, 20, 92
@@ -317,9 +349,7 @@ def projects(u):
 <rect class="cursor" x="{x + 30 + tw:.0f}" y="{y + 66}" width="11" height="2.5" fill="#58a6ff"/>
 {desc_svg}
 {pill}
-<text class="mono" x="{x + 22}" y="{y + 168}" font-size="12" fill="{accent}">★</text>
-<text class="mono" x="{x + 40}" y="{y + 168}" font-size="12" fill="#9aa4b2">{r["stargazerCount"]}   {esc(ago(r.get("pushedAt")))}</text>
-{donut(x + cw - 62, y + 112, langs, r["languages"]["totalSize"])}
+{status(x, y, cw, r, langs, accent)}
 </g>""")
     body = frame(h, "p") + f"""
 <text class="mono" x="44" y="50" font-size="12.5" font-weight="700" letter-spacing="2.4" fill="#58a6ff">PROJECTS.LIST</text>
@@ -421,35 +451,30 @@ def signal(u):
 
 def stats(u):
     h = 238
-    repos = u["repositories"]["nodes"]
-    vals = [
-        ("Stars", sum(r["stargazerCount"] for r in repos), "#58a6ff"),
-        ("Contributions", u["contributionsCollection"]["contributionCalendar"]["totalContributions"], "#22d3ee"),
-        ("Repos", u["repositories"]["totalCount"], "#a371f7"),
-        ("Followers", u["followers"]["totalCount"], "#3fb950"),
-    ]
-    peak = max(v for _, v, _ in vals) or 1
-    tw, gap, y0 = 172, 16, 92
-    x0 = (W - (4 * tw + 3 * gap)) / 2
+    vals = CONFIG["proof"]
+    n = len(vals)
+    gap = 16
+    tw = (W - 72 - 2 * 20 - (n - 1) * gap) / n
+    x0 = (W - (n * tw + (n - 1) * gap)) / 2
+    y0 = 92
     tiles = []
-    for i, (label, v, color) in enumerate(vals):
+    for i, (v, label, sub, color) in enumerate(vals):
         x = x0 + i * (tw + gap)
-        frac = max(.07, math.log1p(v) / math.log1p(peak))
-        bw = (tw - 48) * frac
+        bw = tw - 48
         tiles.append(f"""
-<rect x="{x}" y="{y0}" width="{tw}" height="104" rx="14" fill="#090c11" fill-opacity=".8" stroke="{BORDER}" stroke-opacity=".85"/>
-<text x="{x + 24}" y="{y0 + 30}" font-size="13" font-weight="700" letter-spacing="1" fill="#9aa4b2">{label}</text>
-<text x="{x + 22}" y="{y0 + 70}" font-size="36" font-weight="800" fill="{color}">{fmt(v)}</text>
-<rect x="{x + 24}" y="{y0 + 83}" width="{tw - 48}" height="7" rx="3.5" fill="#1f242c"/>
-<rect x="{x + 24}" y="{y0 + 83}" width="{bw:.1f}" height="7" rx="3.5" fill="{color}"><animate attributeName="width" values="0;0;{bw:.1f}" keyTimes="0;{0.08 * i:.2f};1" dur="{1.4 + 0.15 * i:.2f}s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>""")
+<rect x="{x:.1f}" y="{y0}" width="{tw:.1f}" height="104" rx="14" fill="#090c11" fill-opacity=".8" stroke="{BORDER}" stroke-opacity=".85"/>
+<text x="{x + 22:.1f}" y="{y0 + 50}" font-size="34" font-weight="800" fill="{color}">{esc(v)}</text>
+<text x="{x + 24:.1f}" y="{y0 + 72}" font-size="12.5" font-weight="700" fill="#e6edf3">{esc(label)}</text>
+<text class="mono" x="{x + 24:.1f}" y="{y0 + 88}" font-size="10" fill="#8b949e">{esc(sub)}</text>
+<rect x="{x + 24:.1f}" y="{y0 + 94}" width="{bw:.1f}" height="3" rx="1.5" fill="{color}" fill-opacity=".8"><animate attributeName="width" values="0;0;{bw:.1f}" keyTimes="0;{0.08 * i:.2f};1" dur="{1.4 + 0.15 * i:.2f}s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>""")
     body = frame(h, "s", (36, 24, W - 72, h - 48)) + f"""
-<text x="62" y="58" font-size="26" font-weight="800" fill="#f0f3f8">Profile Signal</text>
-<text x="63" y="78" font-size="13" font-weight="700" letter-spacing=".8" fill="#8b949e">Live GitHub stats, refreshed daily</text>
-<circle class="pulse" cx="{W - 140}" cy="56" r="4" fill="#3b82f6"/>
-<circle cx="{W - 140}" cy="56" r="22" fill="none" stroke="#5b8fd6" stroke-opacity=".12"/>
+<text x="62" y="58" font-size="26" font-weight="800" fill="#f0f3f8">Proof of Work</text>
+<text x="63" y="78" font-size="13" font-weight="700" letter-spacing=".8" fill="#8b949e">Shipped, live, and clickable</text>
+<circle class="pulse" cx="{W - 140}" cy="56" r="4" fill="#3fb950"/>
+<circle cx="{W - 140}" cy="56" r="22" fill="none" stroke="#3fb950" stroke-opacity=".15"/>
 {''.join(tiles)}
 """
-    return svg(h, body, label="GitHub stats")
+    return svg(h, body, label="Proof of work: " + ", ".join(f"{v} {l}" for v, l, _, _ in vals))
 
 
 def footer(u):
