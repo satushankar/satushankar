@@ -36,7 +36,26 @@
   </picture>
 </p>
 
-<!-- LIVE_WIDGETS -->
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-contribution-snake-dark.svg">
+    <img src="./assets/live-contribution-snake-light.svg" alt="Contribution snake" width="100%">
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-contrib-skyline-dark.svg">
+    <img src="./assets/live-contrib-skyline-light.svg" alt="Isometric contribution skyline" width="100%">
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/live-commit-streak-dark.svg">
+    <img src="./assets/live-commit-streak-light.svg" alt="Commit streak" width="49%">
+  </picture>
+</p>
 
 ### Now
 
