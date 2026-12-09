@@ -36,7 +36,7 @@ OUT = os.path.dirname(os.path.abspath(__file__))
 CONFIG = {
     "name": "Krish Singh",
     "tagline": "Product Engineer, IIT Patna. I ship products, not prototypes.",
-    "projects": ["expensio-app", "linknest", "tripsplit", "academic-research-platform"],
+    "projects": ["expensio-app", "linknest"],
     "max_projects": 4,
     "languages": ["TypeScript", "React Native", "Next.js", "Python"],
     # Replaces the star count + language ring on a project card. Showcase repos have
@@ -44,14 +44,11 @@ CONFIG = {
     "badges": {
         "expensio-app": "Google Play",
         "linknest": "Live",
-        "tripsplit": "Live",
-        "academic-research-platform": "Paid client",
     },
     # Proof tiles, in place of stars/followers counts (which read as zeros early on).
     # (value, label, sub-label, colour). Every claim must be clickable from the README.
     "proof": [
         ("1", "App on Google Play", "com.krish.expensio", "#3fb950"),
-        ("3", "Live web apps", "in production", "#58a6ff"),
         ("20", "ADRs written", "LinkNest decisions", "#a371f7"),
         ("1st", "NJACK OSS Sprint", "open source", "#22d3ee"),
     ],

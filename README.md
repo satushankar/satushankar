@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./signal/header.svg" width="100%" alt="krish (@satushankar)" />
+<img src="./signal/orbit.webp" width="100%" alt="Krish Singh, Product Engineer at IIT Patna. I ship products, not prototypes. 3D scene of Expensio on a phone and LinkNest in a browser." />
 
 <img src="./signal/projects.svg" width="100%" alt="Pinned projects" />
 
