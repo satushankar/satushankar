@@ -1,11 +1,15 @@
 <div align="center">
-  <a href="https://github.com/satushankar">
+  <a href="https://portfolio-pink-nine-28.vercel.app/">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/signal-hero-dark.svg">
-      <img src="./assets/signal-hero-light.svg" alt="Krish Singh — @satushankar · Building with TypeScript on GitHub" width="100%" />
+      <img src="./assets/signal-hero-light.svg" alt="Krish Singh — Product Engineer, IIT Patna. I ship products, not prototypes." width="100%" />
     </picture>
   </a>
 </div>
+
+<br />
+
+> I orchestrate AI rather than depend on it. I architect the workflow, set the contracts, and review every output. The leverage is real, but the engineering judgment stays mine.
 
 <br />
 
@@ -13,35 +17,42 @@
 
 <table>
   <tr>
-    <td width="33.3%" valign="top">
-      <a href="https://github.com/satushankar/expensio-app"><strong>Expensio</strong></a> <code>Google Play</code>
+    <td width="25%" valign="top">
+      <a href="https://play.google.com/store/apps/details?id=com.krish.expensio"><strong>Expensio</strong></a> <code>Google Play</code>
       <br /><br />
-      Offline-first expense tracker built for India, live on Google Play. No ads, no tracking.
+      Offline-first expense tracker, shipped solo to the Play Store. No ads, no tracking.
       <br /><br />
-      <sub><code>React Native</code> <code>Local-First</code></sub>
+      <sub><code>React Native 0.81</code> <code>TypeScript</code></sub>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://linknest-inky.vercel.app"><strong>LinkNest</strong></a> <code>TypeScript</code>
+    <td width="25%" valign="top">
+      <a href="https://linknest-inky.vercel.app"><strong>LinkNest</strong></a> <code>Live</code>
       <br /><br />
-      Visual bookmark manager with on-device semantic search. 20 ADRs documented.
+      Local-first bookmark manager with on-device semantic search. 20 ADRs.
       <br /><br />
-      <sub><code>Next.js</code> <code>On-Device AI</code></sub>
+      <sub><code>Next.js 16</code> <code>React 19</code></sub>
     </td>
-    <td width="33.3%" valign="top">
-      <a href="https://github.com/satushankar/rahul-mishra-iitp-v2"><strong>Research Platform</strong></a> <code>TypeScript</code>
+    <td width="25%" valign="top">
+      <a href="https://github.com/satushankar/rahul-mishra-iitp-v2"><strong>Research Platform</strong></a> <code>Live</code>
       <br /><br />
-      Faculty publications platform: 45 papers, faceted search, DOI export, WCAG 2.2 AA.
+      WCAG 2.2 AA publications platform for an IIT Patna faculty member. Zero layout shift.
       <br /><br />
-      <sub><code>Next.js</code> <code>Accessibility</code></sub>
+      <sub><code>RSC</code> <code>React 19</code></sub>
+    </td>
+    <td width="25%" valign="top">
+      <a href="https://github.com/satushankar/student-affairs-office-iitp"><strong>Student Affairs</strong></a> <code>Live</code>
+      <br /><br />
+      Data-driven institutional site with a hardened contact form.
+      <br /><br />
+      <sub><code>App Router</code> <code>TypeScript</code></sub>
     </td>
   </tr>
   <tr>
-    <td colspan="3">
+    <td colspan="4">
       <sub>
-        <strong>Also building:</strong>
+        <strong>Also:</strong>
         <a href="https://github.com/satushankar/saakshya">Saakshya</a> (SIH26231 verifiable field drug-test companion) &bull;
-        <a href="https://github.com/stc-iitp/stc-iitp-website">STC IITP Website</a> &bull;
-        <strong>1st Place OSS Sprint</strong> — 25 merged PRs in 3 days on a TypeScript task queue
+        <a href="https://github.com/satushankar/expensio-app">Expensio docs</a> &bull;
+        <strong>1st place, NJACK Open Source Sprint</strong> — 26 merged PRs in 3 days, fixing race conditions in someone else's codebase
       </sub>
     </td>
   </tr>
@@ -52,7 +63,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-signal-dark.svg">
-    <img src="./assets/profile-signal-light.svg" alt="Profile signal: 355+ contributions, 45 merged pull requests, 20 architecture decision records" width="100%" />
+    <img src="./assets/profile-signal-light.svg" alt="26 merged pull requests, 1 app on Google Play, 3 live web apps" width="100%" />
   </picture>
 </div>
 
@@ -60,7 +71,11 @@
 
 <div align="center">
   <sub>
-    <strong>Now:</strong> Looking for a paid <strong>Summer 2027</strong> software internship (Mobile, Full-Stack, or Developer Tools).<br />
-    B.Tech EEE, <strong>IIT Patna</strong> &bull; Sub-Coordinator, DevOps Division at <strong>NJACK</strong> — running contributor workshops &amp; curating OSS.
+    <a href="https://portfolio-pink-nine-28.vercel.app/">Portfolio</a> &bull;
+    <a href="https://www.linkedin.com/in/krish-appcreations">LinkedIn</a> &bull;
+    <a href="https://play.google.com/store/apps/details?id=com.krish.expensio">Google Play</a>
+    <br /><br />
+    <strong>Open to internships.</strong> Summer 2027, paid. Mobile, full-stack, or developer tools.<br />
+    B.Tech Electrical &amp; Electronics, <strong>IIT Patna</strong> &bull; Sub-Coordinator, Dev/OS Division at <strong>NJACK</strong>
   </sub>
 </div>
