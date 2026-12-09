@@ -1,0 +1,50 @@
+name: Refresh profile live widgets
+
+on:
+  schedule:
+    # Weekly. These commits land on a public profile repo, so keep the noise low.
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-live-widgets:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate theme-matched live SVGs (zero pip deps)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional secrets when enabling wakatime-weekly or spotify-recent:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
+          SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
+          SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
+        run: |
+          # Supported live widgets (10): github-stats, coding-rhythm, rss-feed,
+          # live-weather, wakatime-weekly, spotify-recent, contribution-snake,
+          # contrib-skyline, commit-streak, recent-activity
+          python scripts/generate_live_widgets.py \
+            --username "${{ github.repository_owner }}" \
+            --theme "pcb-solder-mask" \
+            --widgets "contribution-snake:4,contrib-skyline:4,commit-streak:2" \
+            --out-dir "assets"
+
+      - name: Commit & push updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/live-*.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(gitskins): refresh live profile widgets"
+            git push
+          fi
