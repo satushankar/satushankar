@@ -25,7 +25,7 @@
       <sub><code>React Native 0.81</code> <code>TypeScript</code></sub>
     </td>
     <td width="25%" valign="top">
-      <a href="https://linknest-inky.vercel.app"><strong>LinkNest</strong></a> <code>Live</code>
+      <a href="https://github.com/satushankar/linknest"><strong>LinkNest</strong></a> <code>Live</code>
       <br /><br />
       Local-first bookmark manager with on-device semantic search. 20 ADRs.
       <br /><br />
