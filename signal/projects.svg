@@ -43,7 +43,7 @@ text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Ub
 <rect class="cursor" x="184" y="158" width="11" height="2.5" fill="#58a6ff"/>
 <text class="mono" x="52" y="188" font-size="12" fill="#9aa4b2">Offline-first expense tracker for</text><text class="mono" x="52" y="206" font-size="12" fill="#9aa4b2">India. Live on Google Play. React…</text>
 
-<circle class="pulse" cx="56" cy="256" r="4" fill="#3fb950"/><text class="mono" x="68" y="260" font-size="12" font-weight="700" fill="#3fb950">GOOGLE PLAY</text><text class="mono" x="388" y="260" text-anchor="end" font-size="11" fill="#6e7681">updated today</text><circle cx="348" cy="204" r="30" fill="none" stroke="#1c2129" stroke-width="8"/><circle cx="348" cy="204" r="30" fill="none" stroke="#3fb950" stroke-width="8" stroke-opacity=".85"/><circle class="pulse" cx="348" cy="204" r="36" fill="none" stroke="#3fb950" stroke-opacity=".35"/><text x="348" y="208.5" text-anchor="middle" font-size="11.5" font-weight="800" fill="#f0f3f8">LIVE</text>
+<circle class="pulse" cx="56" cy="256" r="4" fill="#3fb950"/><text class="mono" x="68" y="260" font-size="12" font-weight="700" fill="#3fb950">GOOGLE PLAY</text><text class="mono" x="388" y="260" text-anchor="end" font-size="11" fill="#6e7681">updated 1d ago</text><circle cx="348" cy="204" r="30" fill="none" stroke="#1c2129" stroke-width="8"/><circle cx="348" cy="204" r="30" fill="none" stroke="#3fb950" stroke-width="8" stroke-opacity=".85"/><circle class="pulse" cx="348" cy="204" r="36" fill="none" stroke="#3fb950" stroke-opacity=".35"/><text x="348" y="208.5" text-anchor="middle" font-size="11.5" font-weight="800" fill="#f0f3f8">LIVE</text>
 </g>
 <g>
 <rect x="430" y="92" width="380" height="182" rx="12" fill="#0a0d12" fill-opacity=".78" stroke="#3a6db0" stroke-opacity=".85"/>
@@ -55,7 +55,7 @@ text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Ub
 <rect class="cursor" x="542" y="158" width="11" height="2.5" fill="#58a6ff"/>
 <text class="mono" x="452" y="188" font-size="12" fill="#9aa4b2">Local-first visual bookmark</text><text class="mono" x="452" y="206" font-size="12" fill="#9aa4b2">manager. Next.js 16, React 19…</text>
 
-<circle class="pulse" cx="456" cy="256" r="4" fill="#3fb950"/><text class="mono" x="468" y="260" font-size="12" font-weight="700" fill="#3fb950">LIVE</text><text class="mono" x="788" y="260" text-anchor="end" font-size="11" fill="#6e7681">updated today</text><circle cx="748" cy="204" r="30" fill="none" stroke="#1c2129" stroke-width="8"/><circle cx="748" cy="204" r="30" fill="none" stroke="#3fb950" stroke-width="8" stroke-opacity=".85"/><circle class="pulse" cx="748" cy="204" r="36" fill="none" stroke="#3fb950" stroke-opacity=".35"/><text x="748" y="208.5" text-anchor="middle" font-size="11.5" font-weight="800" fill="#f0f3f8">LIVE</text>
+<circle class="pulse" cx="456" cy="256" r="4" fill="#3fb950"/><text class="mono" x="468" y="260" font-size="12" font-weight="700" fill="#3fb950">LIVE</text><text class="mono" x="788" y="260" text-anchor="end" font-size="11" fill="#6e7681">updated 1d ago</text><circle cx="748" cy="204" r="30" fill="none" stroke="#1c2129" stroke-width="8"/><circle cx="748" cy="204" r="30" fill="none" stroke="#3fb950" stroke-width="8" stroke-opacity=".85"/><circle class="pulse" cx="748" cy="204" r="36" fill="none" stroke="#3fb950" stroke-opacity=".35"/><text x="748" y="208.5" text-anchor="middle" font-size="11.5" font-weight="800" fill="#f0f3f8">LIVE</text>
 </g>
 
 </svg>
